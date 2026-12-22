@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Lakshana M, first-year B.E. Computer Science and Engineering student specialising in Cyber Security.">
+<title>Lakshana M | Student Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--text:#eef4ff;--muted:#a8b6ca;--cyan:#67e8f9;--violet:#b9a3ff;--line:#263750}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,88%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;letter-spacing:1.5px;font-size:1.1rem}.brand span{color:var(--cyan)}
+.navlinks{display:flex;gap:23px;flex-wrap:wrap}.navlinks a{font-size:.88rem;color:var(--muted)}.navlinks a:hover{color:var(--cyan)}
+.hero{min-height:610px;display:grid;align-items:center;padding:90px 0 100px;background:radial-gradient(ellipse at 78% 30%,#253766 0%,transparent 38%),radial-gradient(ellipse at 10% 85%,#123c4b 0%,transparent 32%)}
+.kicker{color:var(--cyan);font-size:.8rem;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(3rem,8vw,5.8rem);line-height:1.05;letter-spacing:-3px;margin:18px 0}
+h1 span{background:linear-gradient(100deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.1rem,2.4vw,1.5rem);color:#d6ddf0}
+.intro{max-width:690px;color:var(--muted);margin:22px 0 30px;font-size:1.03rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:12px 19px;border-radius:9px;background:var(--cyan);color:#07111c;font-weight:750}.btn.alt{background:transparent;border:1px solid #5c7190;color:var(--text)}
+section{padding:82px 0;scroll-margin-top:75px}.section-head{margin-bottom:30px}.section-head .kicker{margin-bottom:7px}.section-head h2{font-size:2rem;letter-spacing:-.7px}.section-head p{color:var(--muted);max-width:700px;margin-top:8px}
+.about-grid,.project-grid,.cert-grid,.skill-grid,.achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.panel,.project,.cert-card,.skill-box,.achievement{background:linear-gradient(145deg,var(--panel),#0d1625);border:1px solid var(--line);border-radius:16px;padding:24px}
+.about-copy{color:var(--muted)}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{padding:15px;background:var(--panel2);border-radius:10px}.fact small{display:block;color:var(--cyan);font-size:.72rem;text-transform:uppercase;letter-spacing:1px}.fact strong{font-size:.93rem}
+.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-75px;top:-75px;background:#67e8f914}
+.project .number{color:var(--cyan);font-size:.78rem;letter-spacing:2px}.project h3,.cert-card h3{font-size:1.2rem;margin:8px 0}.project p,.cert-card p{color:var(--muted);font-size:.93rem}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.tag{font-size:.72rem;padding:5px 9px;border:1px solid #344b69;border-radius:20px;color:#c8d8ef}
+.project .event{margin-top:16px;color:var(--cyan);font-size:.82rem;font-weight:650}
+.skills{background:#0b1423}.skill-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.skill-box h3{color:var(--cyan);margin-bottom:12px}.skill-box p{color:var(--muted);margin:5px 0}
+.cert-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cert-card{padding:21px}.cert-icon{font-size:1.4rem;color:var(--cyan)}.eyebrow{font-size:.7rem;text-transform:uppercase;letter-spacing:1.3px;color:var(--violet);font-weight:700}.cert-card h3{font-size:1rem;line-height:1.4}.cert-card p{font-size:.83rem;min-height:45px}.text-link{display:inline-block;margin-top:16px;color:var(--cyan);font-size:.87rem;font-weight:700}.text-link:hover{text-decoration:underline}
+.timeline{border-left:1px solid #4b6c8b;padding-left:22px}.timeline-item{position:relative;margin:0 0 24px}.timeline-item:before{content:"";position:absolute;left:-28px;top:8px;width:10px;height:10px;background:var(--cyan);border-radius:50%}.timeline-item h3{font-size:1rem}.timeline-item p{color:var(--muted);font-size:.9rem}
+.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.achievement h3{color:var(--cyan);font-size:1rem}.achievement p{color:var(--muted);font-size:.9rem;margin-top:5px}
+.contact{background:radial-gradient(ellipse at 50% 100%,#1b3150,transparent 65%);text-align:center}.contact p{color:var(--muted);max-width:650px;margin:10px auto 22px}.contact-note{font-size:.82rem;color:#8293aa!important}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:#8494aa;font-size:.82rem}
+@media(max-width:800px){.cert-grid,.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:12px}.navlinks a{font-size:.78rem}}
+@media(max-width:580px){nav{height:auto;padding:16px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:10px 16px}.hero{min-height:560px}.about-grid,.project-grid,.cert-grid,.skill-grid,.achievement-grid,.facts{grid-template-columns:1fr}section{padding:60px 0}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">LAKSHANA<span>.</span></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="kicker">Student portfolio · Technology · Innovation</div>
+  <h1>Hello, I'm<br><span>Lakshana M.</span></h1>
+  <div class="role">First-Year B.E. CSE (Cyber Security) Student</div>
+  <p class="intro">Curious about technology, interested in cybersecurity and artificial intelligence, and motivated to turn ideas into practical projects. I enjoy learning, solving problems and collaborating with others.</p>
+  <div class="actions"><a class="btn" href="#projects">Explore my work ↓</a><a class="btn alt" href="#certificates">View certificates</a></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>About Me</h2></div>
+  <div class="about-grid">
+    <div class="panel about-copy">I am pursuing B.E. Computer Science and Engineering (Cyber Security) at KPR Institute of Engineering and Technology, Coimbatore. I am building my foundation in programming and exploring how technology can solve everyday problems. My interests include cybersecurity, AI, technical events and hands-on project development. I value creativity, teamwork, communication and continuous learning.</div>
+    <div class="facts">
+      <div class="fact"><small>Education</small><strong>B.E. CSE – Cyber Security</strong></div>
+      <div class="fact"><small>Institute</small><strong>KPR Institute of Engineering and Technology</strong></div>
+      <div class="fact"><small>From</small><strong>Ramanathapuram, Tamil Nadu</strong></div>
+      <div class="fact"><small>Interests</small><strong>Cybersecurity · AI · Puzzles</strong></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects" style="background:#0b1423"><div class="wrap">
+  <div class="section-head"><div class="kicker">Learning by building</div><h2>Projects & Practical Experience</h2><p>Selected projects that reflect my interest in practical problem-solving and technology.</p></div>
+  <div class="project-grid">
+    <article class="project"><div class="number">PROJECT 01 · HARDWARE</div><h3>Automatic Rain Protection Clothesline</h3><p>A working prototype designed to protect drying clothes from rain. It uses a rain sensor with an Arduino Uno and a servo motor to detect rain and control the clothesline mechanism.</p><div class="tags"><span class="tag">Arduino Uno</span><span class="tag">Rain sensor</span><span class="tag">Servo motor</span><span class="tag">Embedded systems</span></div><div class="event">FUSION 2026 · 24-Hours Hardware Hackathon · Theme 9: Smart Home and Consumer Electronics</div></article>
+    <article class="project"><div class="number">PROJECT 02 · SCHOOL PROJECT</div><h3>Laser-Light Security System</h3><p>A basic security-alert project using a laser light and buzzer. It demonstrates how an alert can be triggered when the laser beam is interrupted.</p><div class="tags"><span class="tag">Laser light</span><span class="tag">Buzzer</span><span class="tag">Basic electronics</span></div></article>
+  </div>
+</div></section>
+
+<section class="skills" id="skills"><div class="wrap">
+  <div class="section-head"><div class="kicker">What I'm developing</div><h2>Skills & Interests</h2></div>
+  <div class="skill-grid">
+    <div class="skill-box"><h3>Technical</h3><p>Basic C programming</p><p>MS Office</p><p>Arduino project exposure</p><p>Introductory cybersecurity concepts</p></div>
+    <div class="skill-box"><h3>Strengths</h3><p>Creativity</p><p>Problem-solving</p><p>Teamwork</p><p>Communication</p><p>Continuous learning</p></div>
+    <div class="skill-box"><h3>Interests</h3><p>Cybersecurity</p><p>Artificial intelligence</p><p>Technical events</p><p>Reading Tamil books</p><p>Solving puzzles</p></div>
+  </div>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+  <div class="section-head"><div class="kicker">Courses, events & participation</div><h2>Certificates</h2><p>Select “View certificate” to open the corresponding certificate PDF.</p></div>
+  <div class="cert-grid">
+    
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Technical event</span>
+        <h3>FUSION 2026 – 24-Hours Hardware Hackathon</h3>
+        <p>KPR Institute of Engineering and Technology</p>
+        <a class="text-link" href="certificates/fusion-2026.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Workshop</span>
+        <h3>AI | E Workshop</h3>
+        <p>EC-Council</p>
+        <a class="text-link" href="certificates/ai-e-workshop.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Course completion</span>
+        <h3>Calculations with Vectors and Matrices</h3>
+        <p>MathWorks</p>
+        <a class="text-link" href="certificates/vectors-matrices.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Course completion</span>
+        <h3>Machine Learning Onramp</h3>
+        <p>MathWorks</p>
+        <a class="text-link" href="certificates/machine-learning-onramp.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Quiz participation</span>
+        <h3>Bharatiya Gyan Quiz – Metallurgy &amp; Chemistry</h3>
+        <p>IKS Division, Ministry of Education &amp; MyGov</p>
+        <a class="text-link" href="certificates/bharatiya-gyan-quiz.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Awareness</span>
+        <h3>Hands-Only CPR Participation</h3>
+        <p>American Heart Association</p>
+        <a class="text-link" href="certificates/hands-only-cpr.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Certification</span>
+        <h3>Gemini Certified Student</h3>
+        <p>Google for Education</p>
+        <a class="text-link" href="certificates/gemini-certified-student.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Course completion</span>
+        <h3>MATLAB Onramp</h3>
+        <p>MathWorks</p>
+        <a class="text-link" href="certificates/matlab-onramp.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Quiz participation</span>
+        <h3>Cyber Security Awareness Quiz</h3>
+        <p>MyGov &amp; DSCI</p>
+        <a class="text-link" href="certificates/cyber-security-awareness.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Quiz participation</span>
+        <h3>NUSRL–CyberPeace Cybersecurity IQ Quiz 2026</h3>
+        <p>NUSRL &amp; MyGov</p>
+        <a class="text-link" href="certificates/cyberpeace-quiz.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+
+      <article class="cert-card">
+        <div class="cert-icon">✦</div>
+        <span class="eyebrow">Technical event</span>
+        <h3>IDEA PITCH Participation</h3>
+        <p>KPR Institute of Engineering and Technology &amp; ISTE</p>
+        <a class="text-link" href="certificates/idea-pitch.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+      </article>
+  </div>
+</div></section>
+
+<section id="education" style="background:#0b1423"><div class="wrap">
+  <div class="section-head"><div class="kicker">My academic journey</div><h2>Education & Achievements</h2></div>
+  <div class="about-grid">
+    <div class="panel"><div class="timeline">
+      <div class="timeline-item"><h3>B.E. Computer Science and Engineering (Cyber Security)</h3><p>KPR Institute of Engineering and Technology, Coimbatore · 2026–Present</p></div>
+      <div class="timeline-item"><h3>Higher Secondary – Class XII</h3><p>A.V.M.S. Matric Higher Secondary School, Ramanathapuram · 92%</p></div>
+      <div class="timeline-item"><h3>Secondary – Class X</h3><p>National Academy Montessori Matric Higher Secondary School, Ramanathapuram · 97.5%</p></div>
+    </div></div>
+    <div class="achievement-grid">
+      <div class="achievement"><h3>Academic performance</h3><p>Strong school academic record, including 97.5% in Class X and 92% in Class XII.</p></div>
+      <div class="achievement"><h3>Tamil Elocution</h3><p>Third Prize – Tamil Elocution, 2023.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="kicker">Let's connect</div><h2>Open to learning & collaboration</h2>
+  <p>I'm interested in connecting with fellow learners, exploring new technologies and taking part in meaningful technical opportunities.</p>
+  <p class="contact-note">Add your professional email, LinkedIn and GitHub links here before publishing.</p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Lakshana M · Student Portfolio</div></footer>
+</body></html>
